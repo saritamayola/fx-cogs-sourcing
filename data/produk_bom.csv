@@ -1,0 +1,16 @@
+nama_bahan,toko_supplier,negara,mata_uang,harga_satuan,ongkir,min_order
+Lampu LED Strip 5M,Elektro Pekanbaru,Indonesia,IDR,65000,12000,5
+Lampu LED Strip 5M,Shenzhen OptoTech,China,CNH,18.5,32.0,10
+Lampu LED Strip 5M,Akihabara Light Co,Jepang,JPY,520.0,1500.0,10
+Modul ESP32 WiFi,Glodok Elektronik,Indonesia,IDR,78000,15000,5
+Modul ESP32 WiFi,Huaqiangbei Chips,China,CNH,21.0,28.0,10
+Modul ESP32 WiFi,Adafruit Direct,Amerika Serikat,USD,4.5,14.0,10
+Adapter Power Supply 12V,Riau Komponen,Indonesia,IDR,48000,10000,10
+Adapter Power Supply 12V,Guangdong Power Ltd,China,CNH,12.5,35.0,20
+Adapter Power Supply 12V,Tokyo Volt Supply,Jepang,JPY,380.0,1400.0,20
+Sensor Ultrasonik HC-SR04,Panam Robotic,Indonesia,IDR,18000,10000,10
+Sensor Ultrasonik HC-SR04,Shenzhen Sensor Hub,China,CNH,4.2,22.0,20
+Sensor Ultrasonik HC-SR04,SparkFun Electronics,Amerika Serikat,USD,1.2,12.0,15
+Kabel Jumper Dupont 40pcs,Toko Teknik Riau,Indonesia,IDR,14000,8000,10
+Kabel Jumper Dupont 40pcs,Yiwu Wire Tech,China,CNH,2.8,18.0,30
+Kabel Jumper Dupont 40pcs,Nippon Cable Works,Jepang,JPY,85.0,1100.0,25
