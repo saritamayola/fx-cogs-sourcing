@@ -37,6 +37,3 @@ Tambahkan kurs baru di bagian bawah `kurs_harian.csv` dengan urutan tanggal naik
 - BI hanya kurs acuan dan tidak ikut dipilih sebagai bank termurah.
 - CNH dan CNY dianggap setara.
 - Jika pesanan di bawah minimal order, jumlah dinaikkan ke minimal order.
-
-- CNH dan CNY dianggap setara.
-- Jika pesanan di bawah minimal order, jumlah dinaikkan ke minimal order.
